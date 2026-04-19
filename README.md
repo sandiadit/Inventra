@@ -36,10 +36,21 @@
 
 ## 📸 Screenshots
 
-> *Tambahkan screenshot aplikasi di sini setelah deploy atau jalankan secara lokal.*
-> Disarankan menambahkan: Dashboard, Halaman Barang, Form Purchase Order, dan Laporan.
+### Login & Dashboard
+![Login](screenshots/login.png)
+![Dashboard](screenshots/dashboard1.png)
+![Dashboard](screenshots/dashboard2.png)
 
----
+### Master Data
+![Master Barang](screenshots/master-barang.png)
+![Master Supplier](screenshots/master-supplier.png)
+
+### Transaksi
+![Pengeluaran](screenshots/outgoing.png)
+![Peminjaman](screenshots/peminjaman.png)
+
+### Laporan
+![Report Monthly](screenshots/report-monthly.png)
 
 ## 🛠️ Tech Stack
 
